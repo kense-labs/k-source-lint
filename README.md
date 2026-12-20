@@ -1,6 +1,6 @@
 # k-source-lint
 
-K0914 · 静态规则框架 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0914 · 静态规则框架 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 静态规则检查框架，评估行长超限、深度嵌套与未用变量诊断，在 deny_warnings 模式下警告自动升级为阻断错误。
 
@@ -11,7 +11,7 @@ K0914 · 静态规则框架 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import source_lint;`：
 
 ```sh
-k add kense-labs/k-source-lint --version "^0.1.0"
+k add kense-labs/k-source-lint --version "^0.1.1"
 k lock
 k audit
 ```

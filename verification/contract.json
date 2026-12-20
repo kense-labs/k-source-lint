@@ -1,0 +1,8 @@
+{
+  "scope": "静态规则检查框架，评估行长超限、深度嵌套与未用变量诊断，在 deny_warnings 模式下警告自动升级为阻断错误。",
+  "domain": "行宽、嵌套深度、未用变量数与严格模式共 32 组静态检查判定。",
+  "mutant": [
+    "    if errors > 0 || (deny_warnings && warnings > 0) {",
+    "    if errors > 0 {"
+  ]
+}

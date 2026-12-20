@@ -1,4 +1,4 @@
-namespace core;
+namespace source_lint_core;
 
 import std;
 

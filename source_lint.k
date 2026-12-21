@@ -10,14 +10,14 @@ struct LintReport {
     errors:   i64  = 0,
 }
 
-fn lint_diagnostic(rc: i64) -> const u8[:] {
+inline fn lint_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_lint_metrics"; }
     if rc == 2 { return "lint_violations_detected"; }
     return "unknown_error";
 }
 
-fn lint_file(max_line_len: i64, max_nesting: i64, unused_vars: i64, deny_warnings: bool) -> LintReport {
+inline fn lint_file(max_line_len: i64, max_nesting: i64, unused_vars: i64, deny_warnings: bool) -> LintReport {
     if max_line_len < 0 || max_nesting < 0 || unused_vars < 0 {
         return LintReport { ok: false, rc: 1, .. };
     }
